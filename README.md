@@ -72,13 +72,14 @@ sqlite3 vosb_contracts.db < queries/01_baseline_scorecard.sql
 
 ## Key Findings
 
-*(To be updated after live data run)*
+*Based on 15,000 VOSB contract awards, $96.54B total — FY2022–2024*
 
-- **Baseline:** VOSB firms received approximately X% of federal small business contract dollars across FY2022–2024
-- **Top agency:** [Agency] directed the highest share of contract dollars to veteran-owned firms at X%
-- **Geographic concentration:** The top 10 states account for ~X% of all VOSB contract dollars
-- **Largest opportunity gap:** [Industry] had the widest gap between total SB spend and VOSB capture
-- **Trend:** VOSB contracting [grew/declined] X% year-over-year from FY2022 to FY2024
+- **Scale:** Veteran-owned firms secured $96.54B in federal contracts over three fiscal years, growing steadily from $30.3B (FY2022) → $32.5B (FY2023) → $33.8B (FY2024) — an 11.5% increase over the study period.
+- **Agency concentration:** The Department of Veterans Affairs accounts for $65.5B (67.8%) of all VOSB contract dollars across 11,272 awards — by far the largest champion of veteran business in the federal government. The Department of Defense is second at $18.8B.
+- **Geographic concentration:** Virginia alone accounts for $20.7B (21.4% of all VOSB dollars), driven by proximity to the Pentagon and VA headquarters. The top 5 states (VA, DC, CA, MD, TX) represent nearly half of all VOSB contract activity.
+- **Top firms:** Four Points Technology, L.L.C. led all veteran-owned contractors at $3.5B across 295 awards, followed by V3Gate LLC ($3.0B) and Minburn Technology Group ($2.0B).
+- **Year-over-year trend:** VOSB contracting grew in both dollar value and award count every year from FY2022 to FY2024, with the largest single-year jump between FY2022 and FY2023 (+$2.17B, +7.2%).
+- **Data note:** NAICS codes are sparsely populated for large IDIQ umbrella contracts in the USASpending API — industry-level analysis reflects contracts where NAICS data is available.
 
 ---
 

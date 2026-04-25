@@ -118,14 +118,13 @@ def build_payload(fiscal_year: int, set_aside_codes: list, page: int) -> dict:
             "Award ID",
             "Start Date",
             "Recipient Name",
-            "recipient_location_state_name",
+            "Place of Performance State Code",
             "Awarding Agency",
             "Awarding Sub Agency",
             "NAICS Code",
             "NAICS Description",
             "Award Amount",
-            "SAI Number",
-            "Type of Set Aside",
+            "Type of Set Aside Code",
         ],
         "page":   page,
         "limit":  PAGE_LIMIT,
@@ -179,14 +178,14 @@ def load_awards(conn: sqlite3.Connection, fiscal_year: int,
                 r.get("Awarding Agency"),
                 r.get("Awarding Sub Agency"),
                 r.get("Recipient Name"),
-                r.get("recipient_location_state_name"),
+                r.get("Place of Performance State Code"),
                 r.get("NAICS Code"),
                 r.get("NAICS Description"),
                 r.get("Award Amount") or 0.0,
                 1,                          # all pulled records are small business contracts
                 1,                          # all are veteran-owned (filtered at API level)
                 is_sdvosb_flag,
-                r.get("Type of Set Aside"),
+                r.get("Type of Set Aside Code"),
             ))
 
         cursor.executemany("""
